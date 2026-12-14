@@ -12,7 +12,7 @@ The skills in this folder are copied from the repositories below, pinned to one 
 | `to-tickets` | Saves to `docs/tickets/<feature>/` only; removed tracker publishing and the issue template. |
 | `diagnosing-bugs` | Feedback-loop list and perf branch rewritten for Android (Gradle tests, adb, golden frames, Perfetto, Vulkan validation); HITL template example changed to on-device playback. |
 | `improve-codebase-architecture` | Calls the installed `grill-me` instead of upstream `grilling`. |
-| `codebase-design` | TypeScript examples replaced with Kotlin ones. |
+| `codebase-design` | TypeScript examples replaced with Kotlin ones. Added project-authored `FOLDER-STRUCTURE.md` (folder layout, layer rules, code map) and widened the description to cover file and folder placement. |
 | `domain-modeling` | Unchanged. |
 
 ### Lauren Tan's pstack (mirror: backnotprop/pstack) — commit `dc4938dcef15a2b1417cc5457a2e3a5b1bdade37`

@@ -27,6 +27,7 @@ IMPORTANT: before starting work on any prompt, begin the reply with one line nam
 | New milestone or feature | `/to-spec`, then `plan-review`, then `/to-tickets`; build one ticket at a time, test first (`tdd`) | `/to-spec`, `/to-tickets`: manual |
 | Reviewing a plan, spec or ticket before building | `plan-review` | automatic |
 | Non-trivial design or new module | `architect`, `codebase-design` (module, interface, seam, depth) | automatic |
+| Creating, moving or naming any file, folder or feature | `codebase-design` → `FOLDER-STRUCTURE.md`; update `docs/CODEMAP.md` | automatic |
 | New domain term or hard-to-reverse decision | `domain-modeling`: update `GLOSSARY.md`, offer an ADR | automatic |
 | Any bug, crash, jank or artifact | `diagnosing-bugs`: a red-capable feedback loop first, no hypothesis without one | automatic |
 | Change to shared code, JNI, shaders, persisted data | `blast-radius` before calling it done | automatic |
@@ -37,6 +38,7 @@ IMPORTANT: before starting work on any prompt, begin the reply with one line nam
 
 - **Reuse first.** Search the codebase and the libraries already in use for an existing function, type, constant or pattern that does the job, and use or extend it. Write new code only when nothing fits, and say what you searched for. Never add a second way to do the same task.
 - **Match the codebase.** Follow the structure, naming, file layout and patterns already used in the module you touch. If an existing pattern is wrong, raise it; don't start a parallel one.
+- **Folder structure.** Start from `docs/CODEMAP.md` to find code. Every file goes where `FOLDER-STRUCTURE.md` (codebase-design skill) says: feature first, then layer (`domain` / `data` / `ui` / `di`); features talk only through `domain`; no `utils`/`helpers`/`common`. If you can't tell where something goes, stop and ask; never improvise a new folder. Keep the code map true in the same change.
 - **Optimized and idiomatic.** Use the library's documented, idiomatic approach (global rule 7) and the efficient choice for the path the code runs on. Per-frame and I/O paths get measured on the phone, not guessed.
 
 ## Bug fixes: root cause only

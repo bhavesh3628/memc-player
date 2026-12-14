@@ -1,0 +1,30 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+
+# Android
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing and secrets
+*.jks
+*.keystore
+secrets.properties
+
+# Third-party sources fetched by build scripts (e.g. Media3/FFmpeg checkouts)
+third_party/
+
+# IDE
+.idea/
+*.iml
+
+# Claude Code personal settings (shared project settings stay in .claude/settings.json)
+.claude/settings.local.json
+
+# OS
+.DS_Store

@@ -28,3 +28,9 @@ third_party/
 
 # OS
 .DS_Store
+
+# Private planning docs: kept local only, never committed (user decision, 15 Dec 2026)
+/docs/specs/
+/docs/tickets/
+/docs/adr/
+/PLAN.md

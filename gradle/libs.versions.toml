@@ -1,0 +1,22 @@
+# Single source of truth for dependency versions (see CLAUDE.md).
+# AGP 9.4.1 + Kotlin 2.5.0 + Gradle 9.8.1 is a combination documented as supported by
+# Kotlin (https://kotlinlang.org/docs/gradle-configure-project.html) and AGP (min Gradle 9.6.0).
+[versions]
+agp = "9.4.1"
+kotlin = "2.5.0"
+composeBom = "2026.12.00"
+activityCompose = "1.13.0"
+
+[libraries]
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+# Built-in Kotlin (AGP 9): no kotlin-android plugin. Declaring the Compose compiler plugin
+# also aligns the Kotlin Gradle plugin to this version.
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

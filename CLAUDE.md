@@ -9,7 +9,8 @@ These rules add to the global rules in `~/.claude/CLAUDE.md` and the principles 
 - `PLAN.md`: scope, tech stack, milestones. Changes to scope or stack need the user's approval first.
 - `docs/specs/`, `docs/tickets/`: per-feature specs and tasks. `GLOSSARY.md`: domain terms. `docs/adr/`: decisions not to re-argue.
 - `gradle/libs.versions.toml`: the only place for dependency versions.
-- Status: plan stage. Milestone 1 creates the Gradle project; add the build/test/lint commands here when it does. Until then, no command has run: never claim a build or test passed.
+- Status: Gradle project skeleton exists (single `:app` module, package `io.github.bhavesh3628.memcplayer`) but has **never been built**. Milestone 1 runs the first build and adds the build/test/lint commands here. Until then, never claim a build or test passed.
+- Toolchain: AGP 9.4.1 + Kotlin 2.5.0 + Gradle 9.8.1 (a combination Kotlin documents as supported). Don't upgrade one without checking the compatibility tables for the others.
 
 ## Environment
 

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Play triangle with two motion trails: interpolated frames. 108dp adaptive icon canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/ic_launcher_foreground"
+        android:pathData="M46,38L72,54L46,70Z" />
+    <path
+        android:fillAlpha="0.55"
+        android:fillColor="@color/ic_launcher_foreground"
+        android:pathData="M38,44L40,44L40,64L38,64Z" />
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="@color/ic_launcher_foreground"
+        android:pathData="M32,48L34,48L34,60L32,60Z" />
+</vector>

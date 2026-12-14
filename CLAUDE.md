@@ -30,6 +30,7 @@ IMPORTANT: before starting work on any prompt, begin the reply with one line nam
 | New domain term or hard-to-reverse decision | `domain-modeling`: update `GLOSSARY.md`, offer an ADR | automatic |
 | Any bug, crash, jank or artifact | `diagnosing-bugs`: a red-capable feedback loop first, no hypothesis without one | automatic |
 | Change to shared code, JNI, shaders, persisted data | `blast-radius` before calling it done | automatic |
+| Any UI work: screens, player controls, dialogs, sheets, error/empty states, animation, visual review | `ui-taste-android` (not the personal `ui-taste`, which targets web/iOS): no AI-default styling, motion with a purpose, checked on the phone | automatic |
 | Periodic design health check (e.g. after each milestone) | `/improve-codebase-architecture` | manual |
 
 ## Before writing code

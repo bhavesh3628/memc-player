@@ -30,6 +30,12 @@ The skills in this folder are copied from the repositories below, pinned to one 
 | `plan-review` | New standalone skill distilled from `plan-eng-review` (scope challenge, review sections, red flags, required outputs). The gstack runtime, telemetry, brain cache, autoplan and review log were removed; the performance section was rewritten for 60/120 Hz video. |
 | `../settings.json` | The protections of `careful` and `guard` are implemented as Claude Code permission `ask`/`deny` rules instead of gstack's hook scripts. |
 
+### UIZZE ui-taste 0.3.0 (uizze-design-v14), from uizze.sh — itself adapted from pbakaus/impeccable (Apache-2.0), ehmo/platform-design-skills (MIT) and Appllama/appllama-skills (MIT)
+
+| Skill | Local changes |
+|---|---|
+| `ui-taste-android` | Renamed from `ui-taste` so a personal install doesn't shadow it. Router rewritten for Android/Compose; iOS, web-audit and operate playbooks removed; project-authored `reference/android-compose.md` added (errors, dialogs, player controls, motion, adb verification). Full record, pinned digests and licences in the skill's own `MODIFICATIONS.md`, `NOTICE`, `LICENSE` and `MANIFEST.json`. |
+
 ## Licences
 
 ### mattpocock/skills
